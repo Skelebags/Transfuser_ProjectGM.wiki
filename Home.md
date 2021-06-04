@@ -2,8 +2,8 @@ Welcome to the **Project GM Development Wiki!**
 
 Navigate to your intended topic below:
 
-[[Art|Art Documentation]]
+* [[Art|Art Documentation]]
 
-[[Design|Design Documentation]]
+* [[Design|Design Documentation]]
 
-[[Code|Technical Documentation]]
+* [[Code|Technical Documentation]]
