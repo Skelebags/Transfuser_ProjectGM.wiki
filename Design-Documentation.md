@@ -2,16 +2,20 @@ This is the **Design Documentation** portal.
 
 Find a specific topic below:
 
-[[Character Info|Character Characteristics]]
+* [[Character Info|Character Characteristics]]
 
-[[Class Info|Class Characteristics]]
+* [[Class Info|Class Characteristics]]
 
-[[Concepts|Design Definitions]]
+* [[Concepts|Design Definitions]]
 
-[[The Guild|Base Building]]
+* [[The Guild|Base Building]]
 
-[[Ability List]]
+* [[Ability List]]
 
-[[Class List]]
+* [[Class List]]
 
+* [[Inventory]]
 
+* [[Levelling System]]
+
+* [[Travelling]]
