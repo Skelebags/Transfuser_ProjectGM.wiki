@@ -8,4 +8,6 @@ Find a specific topic below:
 
 [[Concepts|Design Definitions]]
 
+[[The Guild|Base Building]]
+
 [[
