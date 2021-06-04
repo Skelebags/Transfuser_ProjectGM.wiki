@@ -14,3 +14,5 @@ Keep abilities from previous classes.
 10 levels long.
 Abilities at 1st, 3rd, 5th, 7th, 10th.
 Can only ever be 1 advanced class.
+
+Cannot multiclass out of advanced class
